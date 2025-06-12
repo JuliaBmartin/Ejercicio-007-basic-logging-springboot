@@ -1,0 +1,7 @@
+2025-05-20 12:58:37 [main] INFO  com.example.block3_logging.Main - Starting Main using Java 24 with PID 9440 (C:\Users\EM2025007811\IdeaProjects\Ejercicios\block3-logging\target\classes started by EM2025007811 in C:\Users\EM2025007811\IdeaProjects\Ejercicios\block3-logging)
+2025-05-20 12:58:37 [main] INFO  com.example.block3_logging.Main - No active profile set, falling back to 1 default profile: "default"
+2025-05-20 12:58:37 [main] INFO  com.example.block3_logging.Main - Started Main in 1.077 seconds (process running for 1.414)
+2025-05-20 12:58:41 [main] INFO  com.example.block3_logging.Main - Starting Main using Java 24 with PID 8056 (C:\Users\EM2025007811\IdeaProjects\Ejercicios\block3-logging\target\classes started by EM2025007811 in C:\Users\EM2025007811\IdeaProjects\Ejercicios\block3-logging)
+2025-05-20 12:58:41 [main] INFO  com.example.block3_logging.Main - No active profile set, falling back to 1 default profile: "default"
+2025-05-20 12:58:41 [main] INFO  com.example.block3_logging.Main - Started Main in 1.228 seconds (process running for 1.524)
+2025-05-21 12:18:09 [main] ERROR com.example.block3_logging.Main - Mensaje ERROR
