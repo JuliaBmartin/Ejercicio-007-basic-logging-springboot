@@ -5,3 +5,4 @@
 2025-05-20 12:58:41 [main] INFO  com.example.block3_logging.Main - No active profile set, falling back to 1 default profile: "default"
 2025-05-20 12:58:41 [main] INFO  com.example.block3_logging.Main - Started Main in 1.228 seconds (process running for 1.524)
 2025-05-21 12:18:09 [main] ERROR com.example.block3_logging.Main - Mensaje ERROR
+2026-06-24 09:09:55 [main] ERROR com.example.block3_logging.Main - Mensaje ERROR
